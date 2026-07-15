@@ -5,7 +5,7 @@
 I help businesses ship client-facing platforms — payments, forms, auth, deployments — without the usual deployment headaches.
 
 📍 Based in Ireland · Open to contract & consulting work  
-📧 sharanyave@gmail.com · [LinkedIn](https://www.linkedin.com/in/sharanyave) *(update with your URL)*
+📧 sharanyave@gmail.com · [LinkedIn](https://www.linkedin.com/in/sharanyavsiyer)
 
 ---
 
@@ -83,6 +83,7 @@ If you want to see architecture, case studies, or walkthroughs, **reach out dire
 
 - **Email:** sharanyave@gmail.com
 - **GitHub:** [@sharanyave](https://github.com/sharanyave)
+- **Protfolio:** https://www.sharanyaiyer.ie
 - **Demo site:** [axiom-talent.vercel.app](https://axiom-talent.vercel.app)
 
 ---
